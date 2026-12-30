@@ -6,6 +6,8 @@ Each version lists its changes in this order, leaving out empty sections: Breaki
 
 ## Unreleased
 
+## 0.4.0 (2026-12-30)
+
 ### Breaking Changes
 
 - Remove `net8.0` and `net9.0` from target frameworks. RouteCheck itself now needs the .NET 10 or .NET 11 runtime. Web apps on .NET 8 or later can still be checked.
